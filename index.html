@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <title>Golden Spoon Restaurant | Homepage</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="logo">GOLDEN SPOON RESTAURANT</div>
+    <nav class="nav">
+      <ul class="nav__list">
+        <li class="nav__item"><a href="index.html">Home</a></li>
+        <li class="nav__item"><a href="dailyspecials.html">Daily Specials</a></li>
+       
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main">
+    <section class="main__hero">
+      <img src="./assets/images/Breakfast.jpg" alt="Chef's signature dish" class="main__hero-img">
+      <div class="main__hero-content">
+        <h1 class="main__hero-title">A Taste of Culinary Excellence</h1>
+        <div class="main__hero-text">
+          <p>Welcome to the Golden Spoon Restaurant, where culinary excellence meets a warm and inviting atmosphere. Join us for an unforgettable dining experience. Book your table today!</p>
+          <button class="btn btn--primary">Book a Table</button>
+        </div>
+      </div>
+    </section>
+
+    <aside class="sidebar">
+      <h2 class="sidebar__title">🔥 New Menu Specials</h2>
+      <article class="sidebar__item">
+        <h3 class="sidebar__headline"><a href="#">Seared Scallops with Lemon Butter</a></h3>
+        <p class="sidebar__text">Light, fresh, and perfectly paired with our Pinot Grigio. Available this week only!</p>
+      </article>
+      <hr>
+      <article class="sidebar__item">
+        <h3 class="sidebar__headline"><a href="#">Vegan Truffle Pasta</a></h3>
+        <p class="sidebar__text">Experience our creamy, rich pasta dish made entirely plant-based.</p>
+      </article>
+      <hr>
+      <article class="sidebar__item">
+        <h3 class="sidebar__headline"><a href="#">Weekend Brunch Service</a></h3>
+        <p class="sidebar__text">Starting next Saturday! Sweet and savory breakfast delights from 10 am to 2 pm.</p>
+      </article>
+    </aside>
+
+    <section class="cards">
+      <article class="card">
+        <img src="./assets/images/Steak.jpg" alt="Classic Ribeye Steak" class="card__img">
+        <div class="card__content">
+          <h3 class="card__number">01</h3>
+          <h4 class="card__title"><a href="#">Our Signature Steak</a></h4>
+          <p class="card__text">Aged 28 days and grilled to perfection. Our #1 fan favorite.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="./assets/images/wine.jpeg" alt="Fine Wine Glasses" class="card__img">
+        <div class="card__content">
+          <h3 class="card__number">02</h3>
+          <h4 class="card__title"><a href="#">Fine Wine</a></h4>
+          <p class="card__text">Ask our sommelier for the perfect bottle to complement your meal.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="./assets/images/Cake.jpeg" alt="Chocolate Lava Cake" class="card__img">
+        <div class="card__content">
+          <h3 class="card__number">03</h3>
+          <h4 class="card__title"><a href="#"> Desserts</a></h4>
+          <p class="card__text">The sweet finale: Don't miss our famous molten chocolate lava cake.</p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <!-- Reservation form (restaurant-oriented) -->
+  <form class="form form--floating" aria-label="Table reservation form">
+    <p class="title">Reserve a Table</p>
+    <p class="message">Please fill out the details below and we'll confirm your booking.</p>
+
+    <label>
+      <input class="input" name="name" type="text" required>
+      <span>Full name</span>
+    </label>
+
+    <div class="flex">
+      <label>
+        <input class="input" name="date" type="date" required>
+        <span>Date</span>
+      </label>
+
+      <label>
+        <input class="input" name="time" type="time" required>
+        <span>Time</span>
+      </label>
+    </div>
+
+    <label>
+      <input class="input" name="email" type="email" placeholder="">
+      <span>Email (optional)</span>
+    </label>
+
+    <label>
+      <textarea class="input" name="requests" placeholder="" rows="4"></textarea>
+      <span>Special requests</span>
+    </label>
+
+    <button class="submit">Request Reservation</button>
+  </form>
+
+  <footer class="footer">
+    <div class="footer__container">
+      <div class="footer__about">
+        <h3 class="footer__title">About Us</h3>
+        <p class="footer__description">
+          <strong>Golden Spoon Restaurant offers an exquisite dining experience, blending traditional recipes with modern culinary innovation.</strong>
+        </p>
+        <p class="footer__description">
+          We're dedicated to creating memorable meals using the finest ingredients, served in an elegant and welcoming atmosphere.
+        </p>
+      </div>
+      
+      <div class="footer__contact">
+        <h3 class="footer__title">Reach Us Out</h3>
+        <div class="footer__input-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="Enter your email">
+        </div>
+        <div class="footer__input-group">
+          <label for="feedback">Feedback</label>
+          <textarea id="feedback" placeholder="Leave your comment"></textarea>
+        </div>
+        <button class="footer__button">Submit Feedback</button>
+      </div>
+      
+      <div class="footer__social">
+        <h3 class="footer__title">Connect With Us</h3>
+        <div class="footer__social-icons">
+          <a href="https://www.facebook.com/"><img src="/assets/images/facebook.png" alt="Facebook"></a>
+          <a href="https://www.instagram.com/"><img src="/assets/images/instagram.png" alt="Instagram"></a>
+          <a href="https://pro.twitter.com/"><img src="/assets/images/X.png" alt="X"></a>
+        </div>
+        <p class="footer__tagline">Experience culinary excellence—where tradition meets innovation.</p>
+      </div>
+    </div>
+    
+    <div class="footer__bottom">
+      <p>Developed by Stephen Macharia © 2025. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
